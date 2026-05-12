@@ -80,8 +80,8 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-sm text-gray-400 mb-1">Email Us</p>
-                    <a href="mailto:hello@nexaura.ai" className="text-white font-medium hover:text-primary transition-colors">
-                      hello@nexaura.ai
+                    <a href="mailto:infonexaura.support@gmail.com" className="text-white font-medium hover:text-primary transition-colors">
+                      infonexaura.support@gmail.com
                     </a>
                   </div>
                 </div>
@@ -92,8 +92,8 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-sm text-gray-400 mb-1">Call Us</p>
-                    <a href="tel:+1234567890" className="text-white font-medium hover:text-primary transition-colors">
-                      +1 (234) 567-890
+                    <a href="tel:+919409498515" className="text-white font-medium hover:text-primary transition-colors">
+                      +91 94094 98515
                     </a>
                   </div>
                 </div>
@@ -105,7 +105,7 @@ export default function Contact() {
                   <div>
                     <p className="text-sm text-gray-400 mb-1">Headquarters</p>
                     <p className="text-white font-medium">
-                      123 Innovation Drive,<br />Tech City, TC 90210
+                      Surat, Gujarat
                     </p>
                   </div>
                 </div>

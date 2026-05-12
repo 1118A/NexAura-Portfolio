@@ -25,7 +25,7 @@ export async function POST(req: Request) {
     // Email to agency owner
     const mailOptions = {
       from: `NexAura Website <${process.env.SMTP_USER}>`,
-      to: process.env.CONTACT_EMAIL || "hello@nexaura.ai",
+      to: process.env.CONTACT_EMAIL || "infonexaura.support@gmail.com",
       subject: `New Inquiry from ${name} - ${service}`,
       html: `
         <h2>New Contact Form Submission</h2>
