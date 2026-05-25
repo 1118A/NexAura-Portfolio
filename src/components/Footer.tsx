@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, ArrowRight, Sparkles, Mail } from "lucide-react";
 
 const Twitter = ({ className }: { className?: string }) => (
   <svg className={className} fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -20,40 +20,77 @@ const Instagram = ({ className }: { className?: string }) => (
 
 export default function Footer() {
   return (
-    <footer className="bg-black border-t border-white/5 pt-20 pb-10">
-      <div className="container mx-auto px-6 md:px-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+    <footer className="bg-background pt-28 pb-12 relative overflow-hidden">
+      
+      {/* Massive CTA Section */}
+      <div className="container mx-auto px-6 md:px-12 mb-28">
+        <div className="relative rounded-[40px] overflow-hidden border border-white/5 bg-gradient-to-b from-white/[0.02] to-transparent p-12 md:p-20 text-center space-y-8 shadow-[0_30px_100px_rgba(0,0,0,0.8)]">
+          {/* Ambient Glow */}
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_60%_at_50%_50%,rgba(255,106,0,0.06),transparent_100%)] pointer-events-none" />
+          
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/30 bg-primary/5 text-primary text-[10px] font-bold uppercase tracking-widest relative z-10">
+            <Sparkles className="w-3.5 h-3.5" />
+            <span>Ready to scale?</span>
+          </div>
+
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight text-white max-w-4xl mx-auto leading-none relative z-10">
+            Let's Build the Future of Your <br />
+            <span className="text-gradient">Operations, Together.</span>
+          </h2>
+          
+          <p className="text-gray-400 max-w-xl mx-auto font-light leading-relaxed relative z-10 text-base md:text-lg">
+            Schedule a completely free, hands-on 30-minute system architecture session with our principal engineers today.
+          </p>
+
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4 relative z-10">
+            <a
+              href="#contact"
+              className="group relative bg-primary hover:bg-[#ff8533] text-white px-9 py-4 rounded-full font-bold flex items-center justify-center gap-2.5 transition-all duration-300 shadow-[0_0_30px_rgba(255,106,0,0.3)] hover:shadow-[0_0_40px_rgba(255,106,0,0.5)] overflow-hidden"
+            >
+              <span className="relative z-10 flex items-center gap-2">
+                Book Architecture Call
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </span>
+              <div className="absolute inset-0 bg-gradient-to-r from-orange-600 to-amber-500 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* Footer Navigation */}
+      <div className="container mx-auto px-6 md:px-12 border-t border-white/5 pt-20">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-16">
           {/* Brand */}
           <div className="space-y-6">
             <a href="#" className="flex items-center gap-2">
-              <div className="text-2xl font-bold text-foreground">
-                NEX<span className="text-gradient">AURA</span>
+              <div className="text-2xl font-bold tracking-wider text-white">
+                NEX<span className="text-primary">AURA</span>
               </div>
             </a>
-            <p className="text-gray-400 text-sm leading-relaxed">
-              Empowering businesses with enterprise-grade AI automation. Scale faster, reduce costs, and operate efficiently 24/7.
+            <p className="text-gray-400 text-sm leading-relaxed font-light">
+              Empowering global enterprises with bespoke autonomous frameworks, intelligent natural language routing, and self-healing workflow engines.
             </p>
-            <div className="flex items-center gap-4">
-              <a href="#" className="w-10 h-10 rounded-full glass flex items-center justify-center text-gray-400 hover:text-primary transition-colors">
-                <Twitter className="w-5 h-5" />
+            <div className="flex items-center gap-4 pt-2">
+              <a href="#" className="w-10 h-10 rounded-full border border-white/5 bg-white/[0.02] flex items-center justify-center text-gray-400 hover:text-white transition-all duration-300">
+                <Twitter className="w-4 h-4" />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full glass flex items-center justify-center text-gray-400 hover:text-primary transition-colors">
-                <Linkedin className="w-5 h-5" />
+              <a href="#" className="w-10 h-10 rounded-full border border-white/5 bg-white/[0.02] flex items-center justify-center text-gray-400 hover:text-white transition-all duration-300">
+                <Linkedin className="w-4 h-4" />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full glass flex items-center justify-center text-gray-400 hover:text-primary transition-colors">
-                <Instagram className="w-5 h-5" />
+              <a href="#" className="w-10 h-10 rounded-full border border-white/5 bg-white/[0.02] flex items-center justify-center text-gray-400 hover:text-white transition-all duration-300">
+                <Instagram className="w-4 h-4" />
               </a>
             </div>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-white font-bold mb-6">Quick Links</h4>
-            <ul className="space-y-3">
-              {['About Us', 'Services', 'Case Studies', 'Pricing', 'Contact'].map((link) => (
+            <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-6">Quick Links</h4>
+            <ul className="space-y-3.5">
+              {['Services', 'Why Us', 'Case Studies', 'Pricing', 'Contact'].map((link) => (
                 <li key={link}>
-                  <a href="#" className="text-gray-400 hover:text-primary transition-colors text-sm flex items-center group">
-                    <ArrowUpRight className="w-3 h-3 mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all duration-300" />
+                  <a href={`#${link.toLowerCase().replace(' ', '-')}`} className="text-gray-400 hover:text-white transition-colors text-sm font-light flex items-center group">
+                    <ArrowUpRight className="w-3 h-3 mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all duration-300 text-primary" />
                     {link}
                   </a>
                 </li>
@@ -63,11 +100,11 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="text-white font-bold mb-6">Services</h4>
-            <ul className="space-y-3">
-              {['AI Chatbots', 'WhatsApp Automation', 'AI Voice Agents', 'Workflow Systems', 'CRM Integration'].map((service) => (
+            <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-6">Capabilities</h4>
+            <ul className="space-y-3.5">
+              {['AI Chatbots', 'WhatsApp Flows', 'AI Voice Agents', 'Workflow Automation', 'CRM Integrations'].map((service) => (
                 <li key={service}>
-                  <a href="#" className="text-gray-400 hover:text-primary transition-colors text-sm">
+                  <a href="#services" className="text-gray-400 hover:text-white transition-colors text-sm font-light">
                     {service}
                   </a>
                 </li>
@@ -76,27 +113,27 @@ export default function Footer() {
           </div>
 
           {/* Newsletter */}
-          <div>
-            <h4 className="text-white font-bold mb-6">Newsletter</h4>
-            <p className="text-sm text-gray-400 mb-4">Subscribe to get the latest AI automation insights.</p>
-            <form className="relative">
+          <div className="space-y-4">
+            <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-6 font-semibold">Insight Digest</h4>
+            <p className="text-xs text-gray-400 font-light leading-relaxed">Subscribe to receive monthly deep dives on industry-specific LLM implementations and workflow hacks.</p>
+            <form className="relative mt-4">
               <input 
                 type="email" 
-                placeholder="Enter your email" 
-                className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-primary pr-12 transition-colors"
+                placeholder="Enter work email" 
+                className="w-full bg-white/[0.02] border border-white/10 rounded-xl px-4 py-3 text-xs text-white focus:outline-none focus:border-primary pr-12 transition-all duration-300 font-light"
               />
-              <button className="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-white hover:bg-[#ff8533] transition-colors">
-                <ArrowUpRight className="w-4 h-4" />
+              <button className="absolute right-1.5 top-1/2 -translate-y-1/2 w-9 h-9 rounded-lg bg-primary flex items-center justify-center text-white hover:bg-[#ff8533] transition-all duration-300 shadow-[0_0_10px_rgba(255,106,0,0.3)]">
+                <Mail className="w-4 h-4" />
               </button>
             </form>
           </div>
         </div>
 
-        <div className="flex flex-col md:flex-row items-center justify-between pt-8 border-t border-white/5 text-sm text-gray-500">
-          <p>© {new Date().getFullYear()} NexAura AI Automation. All rights reserved.</p>
-          <div className="flex gap-6 mt-4 md:mt-0">
-            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
+        <div className="flex flex-col md:flex-row items-center justify-between pt-8 border-t border-white/5 text-xs text-gray-500">
+          <p>© {new Date().getFullYear()} NexAura. All systems operating nominally.</p>
+          <div className="flex gap-6 mt-4 md:mt-0 font-light">
+            <a href="#" className="hover:text-white transition-colors">Privacy Charter</a>
+            <a href="#" className="hover:text-white transition-colors">Terms of Operations</a>
           </div>
         </div>
       </div>
